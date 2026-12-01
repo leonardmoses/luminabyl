@@ -209,29 +209,21 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Newsletter */}
-      <section id="newsletter" className="scroll-mt-28 px-4 py-20 sm:px-6 sm:py-24">
+      {/* Contact. LATER: bring back the "Join the glow" newsletter signup once an
+          email service is chosen (old markup: git show 3318d13:src/app/page.js). */}
+      <section id="contact" className="scroll-mt-28 px-4 py-20 sm:px-6 sm:py-24">
         <div className="mx-auto max-w-2xl rounded-[2rem] border border-gold/40 bg-sage-light px-6 py-14 text-center sm:px-12">
           <Ornament />
-          <h2 className="mt-5 font-display text-4xl">Join the glow</h2>
+          <h2 className="mt-5 font-display text-4xl">Contact us</h2>
           <p className="mt-3 text-muted-foreground">
-            New candles, seasonal drops and the occasional treat, straight to your inbox.
+            Questions about a product or a custom order? Send us an email.
           </p>
-          <form className="mx-auto mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
-            <label htmlFor="newsletter-email" className="sr-only">Email address</label>
-            <input
-              id="newsletter-email"
-              type="email"
-              placeholder="you@example.com"
-              className="min-w-0 flex-1 rounded-full border border-border bg-background px-5 py-3 text-sm outline-none focus:border-gold"
-            />
-            <button
-              type="button"
-              className="rounded-full bg-accent px-7 py-3 text-sm tracking-wide text-accent-foreground"
-            >
-              Subscribe
-            </button>
-          </form>
+          <a
+            href="mailto:customer.care.luminabyl@gmail.com"
+            className="mt-8 inline-block break-all text-lg underline decoration-gold underline-offset-4 transition hover:text-gold-dark"
+          >
+            customer.care.luminabyl@gmail.com
+          </a>
         </div>
       </section>
     </>

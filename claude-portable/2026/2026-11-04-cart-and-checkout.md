@@ -1,7 +1,7 @@
 # Shopping cart and checkout
 
 - **Date started:** 2026-11-04
-- **Last updated:** 2026-11-05
+- **Last updated:** 2026-12-01
 - **Machine:** Xavier
 - **File:** claude-portable/2026/2026-11-04-cart-and-checkout.md
 
@@ -29,14 +29,14 @@ User wants a shopping cart (add to cart → checkout → enter payment info). Th
 - Recommended cart stored in the browser (localStorage) for guests, with prices always re-read from Supabase on the server at checkout (never trust client prices).
 
 ## Next steps
-1. Get the user's answers and keys.
-2. Create/choose the Supabase project; create `products`, `orders`, `order_items` tables + `product-images` storage bucket with RLS.
-3. Build: product pages, cart (context + localStorage), cart page, checkout server action → Stripe, success page, Stripe webhook route that marks orders paid.
-4. Add env vars locally and in Vercel; register webhook endpoint in Stripe.
+1. User: confirm approach, supply prices and answer the open questions.
+2. Build (no Supabase): cart (localStorage), `/checkout` with Stripe Embedded Checkout, confirmation page. Server looks prices up by slug. Check current Stripe docs for the `ui_mode` value.
+3. Test with Stripe test cards; confirm Vercel env vars; before launch activate Stripe, use live keys, register the domain for Apple/Google Pay.
 
 ## Open questions
-- Product catalog in Stripe (dashboard Products, no Supabase yet) vs Supabase? Recommended Stripe for now. Waiting on the user.
-- A few real products (name, price, photo, description) to seed.
+- Proposed 2026-12-01 (replaces Stripe Products suggestion): keep `src/lib/products.js` as the catalog and send name/price to Stripe at checkout. Supabase not needed. Awaiting user OK.
+- All prices are null; some names are placeholders.
+- Are all sales handed over in Maryland? This was assumed by Claude, not stated by the user; the fixed 6% depends on it.
 
 ## Log
 - 2026-11-04 — Read prior session; listed requirements for cart + checkout for the user.
@@ -47,3 +47,4 @@ User wants a shopping cart (add to cart → checkout → enter payment info). Th
 - 2026-11-05 — User: no shipping yet, in-person handoff at booth or market; future shipping will be US only. Asked about the pickup flow.
 - 2026-11-05 — User: sales happen both online pre-order and at the booth; owner contacts buyers to arrange pickup; collect phone number too.
 - 2026-11-05 — User: no variants (sizes go in the description), made to order, MD sales tax now, no accounts (removed Sign in from header). User asked what Supabase is needed for. Explained it's not strictly needed yet and suggested using Stripe Products as the catalog.
+- 2026-12-01 — User returned and asked for a recap. Checked repo: no payment code exists; Stripe test keys are set locally. Corrected: Stripe receipt emails don't carry free-form pickup wording (put it on our confirmation page).

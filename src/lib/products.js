@@ -18,7 +18,7 @@ export const products = [
     tagline: "100% soy candle · 10 oz jar",
     description:
       "Pink wax topped with two calla lilies. Boxed with a verse inspired by Luke 12:27.",
-    price: null,
+    price: 15,
     images: [
       photo("where-lillies-bloom-candle-2", "Pink candle seen from above, topped with two shimmering calla lilies"),
       photo("where-lillies-bloom-candle-1", "Where Lillies Bloom jar candle with a black lid"),
@@ -33,19 +33,23 @@ export const products = [
     tagline: "Whipped-topping dessert candle",
     description:
       "A blush pumpkin-spice treat in glass, crowned with whipped wax, a dusting of cinnamon and a little pink pumpkin.",
-    price: null,
+    price: 15,
     images: [photo("pumpkin-spice-latte-candle", "Glass candle with whipped topping and a pink pumpkin")],
     tone: "blush",
   },
   {
-    slug: "sage-gold-candle",
+    slug: "sacred-treasure-candle",
     category: "candles",
-    name: "Sage & Gold", // PLACEHOLDER
-    tagline: "Botanical cream candle",
+    name: "Sacred Treasure",
+    tagline: "100% natural soy candle · 6.6 oz",
     description:
-      "Creamy wax scattered with hand-placed sage leaves and gold-flecked blossoms. Quietly elegant.",
-    price: null,
-    images: [photo("sage-gold-candle", "Cream candle in glass decorated with green leaves and gold-flecked pieces")],
+      "Frankincense & Myrrh. Creamy wax decorated with green leaves and gold-flecked accents. Inspired by the gifts of the wise men (Matt 2:11).",
+    price: 15,
+    images: [
+      photo("sacred-treasure-candle-1", "Cream candle in glass decorated with green leaves and gold-flecked pieces"),
+      photo("sacred-treasure-candle-2", "Sacred Treasure Frankincense & Myrrh candle in a kraft gift box"),
+      photo("sacred-treasure-candle-3", "Top of the gift box with a verse from Matthew 2:11"),
+    ],
     tone: "sage",
   },
   {
@@ -55,7 +59,7 @@ export const products = [
     tagline: "Handmade soap",
     description:
       "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Mica powder, Chamomile tea, and Eucalyptus essential oil.",
-    price: null,
+    price: 8,
     images: [photo("chamomile-eucalyptus-soap", "Dark green soap bar with a gold-dusted peach top")],
     tone: "sage",
   },
@@ -67,7 +71,7 @@ export const products = [
     // The label spells it "Charcole"; corrected here.
     description:
       "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Charcoal powder, Lavender essential oil.",
-    price: null,
+    price: 8,
     images: [photo("charcoal-lavender-soap", "Two black and white swirled soap bars on a wooden slice")],
     tone: "sage",
   },
@@ -78,7 +82,7 @@ export const products = [
     tagline: "Handmade soap",
     description:
       "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Mica powder, Orange and Pine essential oils.",
-    price: null,
+    price: 6,
     images: [photo("orange-pine-soap", "Pink and green soap bar with a shimmering textured top")],
     tone: "blush",
   },
@@ -89,7 +93,7 @@ export const products = [
     tagline: "Handmade soap",
     description:
       "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Mica powder, Orange, clove, and cinnamon essential oils.",
-    price: null,
+    price: 12,
     images: [
       photo("winter-orange-spice-soap-1", "Orange and cream soap bar topped with a clove and gold"),
       photo("winter-orange-spice-soap-2", "Winter Orange Spice soap in its paper label"),
@@ -102,7 +106,7 @@ export const products = [
     name: "Christmas Holly",
     tagline: "Handmade soap",
     description: "Rose and cream swirls with a gold-dusted top and a sculpted leaf.",
-    price: null,
+    price: 12,
     images: [photo("christmas-holly-soap", "Rose and cream swirled soap bar with a gold-dusted top and sculpted leaf")],
     tone: "blush",
   },
@@ -110,9 +114,9 @@ export const products = [
     slug: "soap-party-favors",
     category: "more",
     name: "Soap Party Favors",
-    tagline: "Boxed set",
-    description: "Pink and cream daisies with yellow centers, arranged in a box.",
-    price: null,
+    tagline: "Set of 3 soaps",
+    description: "Pink and cream daisy soaps with yellow centers. Each order comes with 3 soaps.",
+    price: 2,
     images: [photo("soap-party-favors", "Box of pink and cream daisies on lilac paper shred")],
     tone: "blush",
   },
@@ -122,7 +126,7 @@ export const products = [
     name: "Pumpkin Wax Melts",
     tagline: "Gift bag",
     description: "Leaf and pumpkin shapes in autumn colors, tied with twine.",
-    price: null,
+    price: 8,
     images: [photo("pumpkin-wax-melts", "Clear bag of autumn leaf and pumpkin shapes tied with twine")],
     tone: "blush",
   },

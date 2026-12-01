@@ -22,9 +22,9 @@ User attached 14 product photos to display for sale and asked whether a whole fo
 ## Next steps
 1. Get prices and the answers below.
 2. Cart + checkout (see 2026-11-04 file).
+3. LATER: add back the "Join the glow" newsletter signup, working (email service with stored list + unsubscribe links, e.g. Mailchimp/Kit/Brevo). Old non-functional markup: `git show 3318d13:src/app/page.js`.
 
 ## Open questions
-- Name for the last placeholder product (Sage & Gold candle).
 - Is photo 13 (no label) really Winter Orange Spice? Matched by look.
 - Are there more photos in the folder?
 - Label spellings "Lillies" and "Charcole": intended?
@@ -39,3 +39,10 @@ User attached 14 product photos to display for sale and asked whether a whole fo
 - 2026-12-01: User approved: Soap Party Favors moved to Soaps; "More handmade pieces" section renamed "Wax Melts".
 - 2026-12-01: User reversed that: Soap Party Favors is back in "More handmade pieces" with both wax melts (section title restored). Keep it this way; do not re-propose.
 - 2026-12-01: User asked to commit and push everything to main.
+- 2026-12-01: Owner: a Soap Party Favors order comes with 3 soaps; added to its description.
+- 2026-12-01: Owner: the whole box is not shipped, so removed box wording from Soap Party Favors (tagline now "Set of 3 soaps"). Owner added most prices in products.js; missing: Pumpkin Spice Latte, Sage & Gold, Winter Holly Wax Melts. Asked whether the $2 price is per soap or per set of 3.
+- 2026-12-01: User renamed Sage & Gold → Sacred Treasure (slug and photo file too). All product names are now the owner's.
+- 2026-12-01: Added 2 gift-box photos to Sacred Treasure (3 total; the first photo sent was unchanged). Tagline and description now use its label: Frankincense & Myrrh, 100% natural soy, 189 g / 6.6 oz, Matt 2:11. Owner priced it $15 and Pumpkin Spice Latte $15. User asked where originals are: temp folder on Xavier only; offered a git-ignored originals/ folder, unanswered.
+- 2026-12-01: "Join the glow" form did nothing (placeholder). At the user's request replaced it with a "Contact us" section linking to customer.care.luminabyl@gmail.com.
+- 2026-12-01: Footer "Contact us" now links to #contact. Footer "Seasonal", "Shipping & returns", "Candle care" are still plain text with no pages.
+- 2026-12-01: Committed and pushed all of the above to main.
