@@ -18,6 +18,13 @@ User wants a shopping cart (add to cart → checkout → enter payment info). Th
 - **Currency: USD.** Payouts to a Capital One (US) bank account.
 - **Products: physical** (handmade candles and soaps).
 - **No shipping for now.** Orders are handed to customers in person at a booth or market. The site handles marketing plus the online sale and payment. Shipping will be added later and will be **US only**, so build checkout so shipping can be switched on later (Stripe Checkout `shipping_address_collection` + `shipping_options`) without a rewrite.
+- **Sales happen both ways:** pre-orders bought online at home, and buyers paying on their own phones at the booth (for example via a QR code). So checkout must be fast and mobile-first.
+- **Pickup is arranged by the owner contacting the buyer** after the order. No event or location picker at checkout.
+- **Collect name, email and phone (required)** at checkout, using Stripe `phone_number_collection`. Orders need an admin view, or at least Stripe dashboard + email notifications, so the owner can contact buyers.
+- **No variants.** Sizes are listed in the product description text only (user's call, for now).
+- **Made to order:** no stock tracking and no "sold out" state.
+- **Sales tax: Maryland 6%, included now.** Recommended a fixed Stripe Tax Rate (6%, exclusive) instead of Stripe Tax: all sales are in-person in MD, and a fixed rate has no per-transaction fee. Switch to Stripe Tax when multi-state shipping starts.
+- **No customer accounts yet.** The "Sign in" placeholder was removed from `Header.js`. Accounts are undecided; all checkout is guest checkout.
 - Card data is entered only inside Stripe's iframe and never touches our server, which keeps PCI scope minimal.
 - Recommended cart stored in the browser (localStorage) for guests, with prices always re-read from Supabase on the server at checkout (never trust client prices).
 
@@ -28,13 +35,7 @@ User wants a shopping cart (add to cart → checkout → enter payment info). Th
 4. Add env vars locally and in Vercel; register webhook endpoint in Stripe.
 
 ## Open questions
-- Pickup flow: do customers pay online ahead of time and pick up at a market, and if so, should they choose which market or event? Or do they buy on their phone at the booth?
-- Contact info to collect at checkout: name + email (Stripe default), plus phone?
-- Variants (scent, size) with different prices?
-- Track stock? Handmade, so likely limited.
-- Sales tax: Stripe Tax now or later?
-- Guest checkout or require accounts?
-- New Supabase project for Luminabyl?
+- Product catalog in Stripe (dashboard Products, no Supabase yet) vs Supabase? Recommended Stripe for now. Waiting on the user.
 - A few real products (name, price, photo, description) to seed.
 
 ## Log
@@ -44,3 +45,5 @@ User wants a shopping cart (add to cart → checkout → enter payment info). Th
 - 2026-11-05 — User added Stripe test keys to `.env.local` on Xavier (verified prefixes `pk_test_` / `sk_test_` only, not values) and is adding them to Vercel env vars. Vercel warned about the `NEXT_PUBLIC_` prefix. That's expected for the publishable key only; `STRIPE_SECRET_KEY` must never get the prefix. Test keys go in all Vercel environments for now and get swapped for live keys at launch.
 - 2026-11-05 — User chose embedded checkout, USD, physical products (candles and soaps). Asked about shipping, variants, stock and Supabase.
 - 2026-11-05 — User: no shipping yet, in-person handoff at booth or market; future shipping will be US only. Asked about the pickup flow.
+- 2026-11-05 — User: sales happen both online pre-order and at the booth; owner contacts buyers to arrange pickup; collect phone number too.
+- 2026-11-05 — User: no variants (sizes go in the description), made to order, MD sales tax now, no accounts (removed Sign in from header). User asked what Supabase is needed for. Explained it's not strictly needed yet and suggested using Stripe Products as the catalog.

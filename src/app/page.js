@@ -2,7 +2,7 @@ import Image from "next/image";
 import HandmadeDisclaimer from "@/components/HandmadeDisclaimer";
 import ProductCard from "@/components/ProductCard";
 import Sparkle, { Ornament } from "@/components/Sparkle";
-import { products } from "@/lib/products";
+import { categories, products } from "@/lib/products";
 
 // Hero and promises copy is placeholder text in the brand's voice.
 // The story and custom-orders copy is the owner's own wording.
@@ -63,8 +63,8 @@ export default function Home() {
             <div className="absolute -inset-4 rounded-t-[999px] rounded-b-[2.5rem] border border-gold/50" />
             <div className="relative aspect-4/5 overflow-hidden rounded-t-[999px] rounded-b-[2rem] shadow-xl shadow-foreground/10">
               <Image
-                src="/products/pumpkin-cream-candle.jpg"
-                alt="Pumpkin Cream candle topped with whipped wax and a pink pumpkin"
+                src="/products/pumpkin-spice-latte-candle.jpg"
+                alt="Pumpkin Spice Latte candle topped with whipped wax and a pink pumpkin"
                 fill
                 priority
                 sizes="(min-width: 768px) 28rem, 90vw"
@@ -92,14 +92,26 @@ export default function Home() {
       <section id="shop" className="mx-auto max-w-6xl scroll-mt-28 px-4 py-20 sm:px-6 sm:py-28">
         <div className="text-center">
           <p className="text-xs uppercase tracking-[0.3em] text-gold-dark">The collection</p>
-          <h2 className="mt-4 font-display text-4xl sm:text-5xl">Our candles</h2>
+          <h2 className="mt-4 font-display text-4xl sm:text-5xl">Our candles &amp; soaps</h2>
           <Ornament className="mt-6" />
         </div>
-        <div className="mx-auto mt-14 grid max-w-4xl gap-16 md:grid-cols-2 md:gap-12">
-          {products.map((product) => (
-            <ProductCard key={product.slug} {...product} />
-          ))}
-        </div>
+        {categories.map((category) => (
+          <div key={category.id} className="mt-16">
+            <h3 className="text-center font-display text-3xl italic">{category.title}</h3>
+            <div className="mt-10 flex flex-wrap justify-center gap-x-10 gap-y-16">
+              {products
+                .filter((product) => product.category === category.id)
+                .map((product) => (
+                  <div
+                    key={product.slug}
+                    className="w-full max-w-sm sm:w-[calc((100%-2.5rem)/2)] lg:w-[calc((100%-5rem)/3)]"
+                  >
+                    <ProductCard {...product} />
+                  </div>
+                ))}
+            </div>
+          </div>
+        ))}
         <HandmadeDisclaimer className="mt-20" />
       </section>
 

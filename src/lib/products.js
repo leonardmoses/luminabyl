@@ -1,24 +1,139 @@
-// Temporary product data until products live in Supabase.
-// Names, descriptions and prices are placeholders: replace with real ones.
+// Temporary product data until the catalog moves to Stripe or Supabase.
+// Soap names and ingredients, and "Where Lillies Bloom", come from the product
+// labels. Entries marked PLACEHOLDER have names made up from the photo: replace
+// them. No prices have been supplied yet (null = "Price coming soon").
+export const categories = [
+  { id: "candles", title: "Candles" },
+  { id: "soaps", title: "Soaps" },
+  { id: "more", title: "More handmade pieces" },
+];
+
+const photo = (file, alt) => ({ src: `/products/${file}.jpg`, alt });
+
 export const products = [
   {
-    slug: "pumpkin-cream-candle",
-    name: "Pumpkin Cream",
+    slug: "where-lillies-bloom-candle",
+    category: "candles",
+    name: "Where Lillies Bloom", // spelled as on the label
+    tagline: "100% soy candle · 10 oz jar",
+    description:
+      "Pink wax topped with two calla lilies. Boxed with a verse inspired by Luke 12:27.",
+    price: null,
+    images: [
+      photo("where-lillies-bloom-candle-2", "Pink candle seen from above, topped with two shimmering calla lilies"),
+      photo("where-lillies-bloom-candle-1", "Where Lillies Bloom jar candle with a black lid"),
+      photo("where-lillies-bloom-candle-3", "Kraft gift box with a verse inspired by Luke 12:27"),
+    ],
+    tone: "blush",
+  },
+  {
+    slug: "pumpkin-spice-latte-candle",
+    category: "candles",
+    name: "Pumpkin Spice Latte",
     tagline: "Whipped-topping dessert candle",
     description:
       "A blush pumpkin-spice treat in glass, crowned with whipped wax, a dusting of cinnamon and a little pink pumpkin.",
     price: null,
-    image: "/products/pumpkin-cream-candle.jpg",
+    images: [photo("pumpkin-spice-latte-candle", "Glass candle with whipped topping and a pink pumpkin")],
     tone: "blush",
   },
   {
     slug: "sage-gold-candle",
-    name: "Sage & Gold",
+    category: "candles",
+    name: "Sage & Gold", // PLACEHOLDER
     tagline: "Botanical cream candle",
     description:
       "Creamy wax scattered with hand-placed sage leaves and gold-flecked blossoms. Quietly elegant.",
     price: null,
-    image: "/products/sage-gold-candle.jpg",
+    images: [photo("sage-gold-candle", "Cream candle in glass decorated with green leaves and gold-flecked pieces")],
+    tone: "sage",
+  },
+  {
+    slug: "chamomile-eucalyptus-soap",
+    category: "soaps",
+    name: "Chamomile & Eucalyptus",
+    tagline: "Handmade soap",
+    description:
+      "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Mica powder, Chamomile tea, and Eucalyptus essential oil.",
+    price: null,
+    images: [photo("chamomile-eucalyptus-soap", "Dark green soap bar with a gold-dusted peach top")],
+    tone: "sage",
+  },
+  {
+    slug: "charcoal-lavender-soap",
+    category: "soaps",
+    name: "Charcoal & Lavender",
+    tagline: "Handmade soap",
+    // The label spells it "Charcole"; corrected here.
+    description:
+      "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Charcoal powder, Lavender essential oil.",
+    price: null,
+    images: [photo("charcoal-lavender-soap", "Two black and white swirled soap bars on a wooden slice")],
+    tone: "sage",
+  },
+  {
+    slug: "orange-pine-soap",
+    category: "soaps",
+    name: "Orange and Pine",
+    tagline: "Handmade soap",
+    description:
+      "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Mica powder, Orange and Pine essential oils.",
+    price: null,
+    images: [photo("orange-pine-soap", "Pink and green soap bar with a shimmering textured top")],
+    tone: "blush",
+  },
+  {
+    slug: "winter-orange-spice-soap",
+    category: "soaps",
+    name: "Winter Orange Spice",
+    tagline: "Handmade soap",
+    description:
+      "Ingredients: Olive oil, Coconut oil, Sodium Hydroxide, Mica powder, Orange, clove, and cinnamon essential oils.",
+    price: null,
+    images: [
+      photo("winter-orange-spice-soap-1", "Orange and cream soap bar topped with a clove and gold"),
+      photo("winter-orange-spice-soap-2", "Winter Orange Spice soap in its paper label"),
+    ],
+    tone: "blush",
+  },
+  {
+    slug: "christmas-holly-soap",
+    category: "soaps",
+    name: "Christmas Holly",
+    tagline: "Handmade soap",
+    description: "Rose and cream swirls with a gold-dusted top and a sculpted leaf.",
+    price: null,
+    images: [photo("christmas-holly-soap", "Rose and cream swirled soap bar with a gold-dusted top and sculpted leaf")],
+    tone: "blush",
+  },
+  {
+    slug: "soap-party-favors",
+    category: "more",
+    name: "Soap Party Favors",
+    tagline: "Boxed set",
+    description: "Pink and cream daisies with yellow centers, arranged in a box.",
+    price: null,
+    images: [photo("soap-party-favors", "Box of pink and cream daisies on lilac paper shred")],
+    tone: "blush",
+  },
+  {
+    slug: "pumpkin-wax-melts",
+    category: "more",
+    name: "Pumpkin Wax Melts",
+    tagline: "Gift bag",
+    description: "Leaf and pumpkin shapes in autumn colors, tied with twine.",
+    price: null,
+    images: [photo("pumpkin-wax-melts", "Clear bag of autumn leaf and pumpkin shapes tied with twine")],
+    tone: "blush",
+  },
+  {
+    slug: "winter-holly-wax-melts",
+    category: "more",
+    name: "Winter Holly Wax Melts",
+    tagline: "Holiday shapes",
+    description: "Red and green poinsettia, holly and leaf shapes for the holidays.",
+    price: null,
+    images: [photo("winter-holly-wax-melts", "Red poinsettia and holly shapes with green leaves on a white plate")],
     tone: "sage",
   },
 ];
