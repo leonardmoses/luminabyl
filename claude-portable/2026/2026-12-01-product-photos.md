@@ -52,3 +52,7 @@ User attached 14 product photos to display for sale and asked whether a whole fo
 - 2026-12-01: Owner confirmed the soap time (8 weeks) includes curing; added "including curing time" to the note. Still unconfirmed: whether 8 weeks covers melt-and-pour and Soap Party Favors; wax melt time.
 - 2026-12-01: Owner no longer makes hot-process soaps: removed that curing card (2 remain, centered). Added "New batches can be made upon request" under the shop heading.
 - 2026-12-01: Verified the disclaimer matches the owner text word for word. Committed and pushed stock counts, making times, "New batches" line and hot-process removal to main.
+- 2026-12-01: Owner: Winter Holly Wax Melts, 12 pieces, $8. Took "12 pieces" as what one order contains (not stock). All products now priced.
+- 2026-12-01: Owner: Pumpkin Wax Melts also come with 12 pieces; added to description (confirms 12 = contents of an order for both).
+- 2026-12-01: Soap Party Favors: organza bag photo is now primary (soap-party-favors-1, cropped to 4:5), box is second (-2). User said they "renamed/reordered" the party favors; no rename found in the repo, so taken as their own files.
+- 2026-12-01: Committed and pushed wax melt details and Soap Party Favors photos to main.
