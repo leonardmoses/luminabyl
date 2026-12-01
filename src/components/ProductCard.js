@@ -1,8 +1,10 @@
 import ProductGallery from "@/components/ProductGallery";
-import { formatPrice } from "@/lib/products";
+import { formatPrice, formatStock } from "@/lib/products";
 
 // Later: link to the product page and a working "Add to cart".
-export default function ProductCard({ name, tagline, description, price, images, tone }) {
+export default function ProductCard({ name, tagline, description, price, stock, images, tone }) {
+  const stockLabel = formatStock(stock);
+
   return (
     <article className="group flex flex-col">
       <ProductGallery name={name} images={images} tone={tone} />
@@ -13,6 +15,7 @@ export default function ProductCard({ name, tagline, description, price, images,
           {description}
         </p>
         <p className="mt-4 font-display text-xl italic text-foreground">{formatPrice(price)}</p>
+        {stockLabel && <p className="mt-1 text-sm font-medium text-gold-dark">{stockLabel}</p>}
         <button
           type="button"
           disabled

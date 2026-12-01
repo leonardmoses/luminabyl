@@ -14,7 +14,6 @@ const promises = [
 
 const curing = [
   { name: "Cold-process soaps", time: "4–6 weeks" },
-  { name: "Hot-process soaps", time: "2–4 weeks" },
   { name: "Hand-poured candles", time: "7–10 days" },
 ];
 
@@ -94,6 +93,15 @@ export default function Home() {
           <p className="text-xs uppercase tracking-[0.3em] text-gold-dark">The collection</p>
           <h2 className="mt-4 font-display text-4xl sm:text-5xl">Our candles &amp; soaps</h2>
           <Ornament className="mt-6" />
+          {/* Made-to-order wording and making times supplied by the owner. */}
+          <p className="mt-6 font-display text-2xl italic">
+            New batches can be made upon request
+          </p>
+          <p className="mx-auto mt-3 max-w-xl leading-relaxed text-muted-foreground">
+            If an item has to be made to order, candles need{" "}
+            <strong className="font-medium text-foreground">10 days</strong> to make and soaps need{" "}
+            <strong className="font-medium text-foreground">8 weeks</strong>, including curing time.
+          </p>
         </div>
         {categories.map((category) => (
           <div key={category.id} className="mt-16">
@@ -175,7 +183,7 @@ export default function Home() {
             </p>
           </div>
 
-          <ul className="mt-12 grid gap-5 sm:grid-cols-3">
+          <ul className="mx-auto mt-12 grid max-w-2xl gap-5 sm:grid-cols-2">
             {curing.map((item) => (
               <li
                 key={item.name}
