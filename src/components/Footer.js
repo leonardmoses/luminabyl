@@ -22,7 +22,7 @@ export default function Footer() {
           <ul className="mt-3 space-y-2 text-foreground/80">
             <li>Shipping &amp; returns</li>
             <li>Candle care</li>
-            <li><Link href="/#contact" className="hover:text-foreground">Contact us</Link></li>
+            <li><a href="mailto:customer.care.luminabyl@gmail.com" className="hover:text-foreground">Contact us</a></li>
           </ul>
         </div>
       </div>
