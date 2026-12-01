@@ -3,6 +3,7 @@ import Link from "next/link";
 
 const navLinks = [
   { href: "/#shop", label: "Shop" },
+  { href: "/#coming-soon", label: "Coming soon" },
   { href: "/#story", label: "Our story" },
   { href: "/#custom", label: "Custom orders" },
 ];

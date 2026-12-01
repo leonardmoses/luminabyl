@@ -1,6 +1,7 @@
 import Image from "next/image";
 import HandmadeDisclaimer from "@/components/HandmadeDisclaimer";
 import ProductCard from "@/components/ProductCard";
+import SneakPeek from "@/components/SneakPeek";
 import Sparkle, { Ornament } from "@/components/Sparkle";
 import { categories, products } from "@/lib/products";
 
@@ -136,6 +137,8 @@ export default function Home() {
         ))}
         <HandmadeDisclaimer className="mt-20" />
       </section>
+
+      <SneakPeek />
 
       {/* Story */}
       <section id="story" className="scroll-mt-28 bg-blush-light">

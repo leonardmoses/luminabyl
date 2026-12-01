@@ -56,3 +56,10 @@ User attached 14 product photos to display for sale and asked whether a whole fo
 - 2026-12-01: Owner: Pumpkin Wax Melts also come with 12 pieces; added to description (confirms 12 = contents of an order for both).
 - 2026-12-01: Soap Party Favors: organza bag photo is now primary (soap-party-favors-1, cropped to 4:5), box is second (-2). User said they "renamed/reordered" the party favors; no rename found in the repo, so taken as their own files.
 - 2026-12-01: Committed and pushed wax melt details and Soap Party Favors photos to main.
+- 2026-12-01: Added Frosted Holly soap ($5 each bar, owner description verbatim, melt-and-pour; photo cropped from landscape to 4:5). New optional priceUnit field. Open: the 8-week note conflicts with melt-and-pour; stock count needed.
+- 2026-12-01: Owner: leave the other site wording as is; only disclose on Frosted Holly that it is not 100% natural and is ready right away. Added to its description.
+- 2026-12-01: DECISION: owner removed Frosted Holly entirely before it was ever pushed, because a not-100%-natural soap conflicts with the brand mission. Do not re-add. Product entry, web photo and priceUnit field removed; the owner original is untouched. Open: custom-orders text still offers melt-and-pour soaps; are Soap Party Favors melt-and-pour?
+- 2026-12-01: Added a "Sneak peek: Coming in January" section (SneakPeek.js, after the shop) with 2 photos and a line that more soaps are coming for Valentines Day and spring. Update or remove once the January soaps go on sale.
+- 2026-12-01: Owner: all candles are 10 oz jars (all 3 taglines say so; Sacred Treasure label prints 189 g / 6.6 oz, likely the wax weight, flagged). Added "Coming soon" to the top menu. Seller always provides product names: do not ask (added to CLAUDE.md).
+- 2026-12-01: User objected to wording Claude added on its own. Removed all 3 candle descriptions; their small text is just "10 oz jar". Rule added to CLAUDE.md. Soaps and other pieces unchanged (their Claude-written text was listed to the user).
+- 2026-12-01: Committed and pushed the sneak peek section, Coming soon menu item and candle text changes to main.

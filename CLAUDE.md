@@ -39,3 +39,5 @@ claude-portable/
 - **Next.js 16 specifics:** middleware is now `src/proxy.js`. Cache Components is enabled, so anything that reads cookies/session (for example, the server Supabase client) must render inside `<Suspense>`. Read `node_modules/next/dist/docs/` before using unfamiliar APIs.
 - **Env vars:** see `.env.example`. Real values only go in `.env.local` (git-ignored) and Vercel → Settings → Environment Variables.
 - **Design:** the landing page is placeholder only. The user will supply page design details; don't invent final branding.
+- **Product names:** the seller always provides them. Do not invent names or keep asking for them.
+- **Product wording:** use only wording the user or seller gives. Do not write taglines or descriptions, and ask before copying text from labels in photos.

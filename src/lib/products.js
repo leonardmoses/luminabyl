@@ -17,9 +17,7 @@ export const products = [
     slug: "where-lillies-bloom-candle",
     category: "candles",
     name: "Where Lillies Bloom", // spelled as on the label
-    tagline: "100% soy candle · 10 oz jar",
-    description:
-      "Pink wax topped with two calla lilies. Boxed with a verse inspired by Luke 12:27.",
+    tagline: "10 oz jar",
     price: 15,
     stock: null,
     images: [
@@ -33,9 +31,7 @@ export const products = [
     slug: "pumpkin-spice-latte-candle",
     category: "candles",
     name: "Pumpkin Spice Latte",
-    tagline: "Whipped-topping dessert candle",
-    description:
-      "A blush pumpkin-spice treat in glass, crowned with whipped wax, a dusting of cinnamon and a little pink pumpkin.",
+    tagline: "10 oz jar",
     price: 15,
     stock: null,
     images: [photo("pumpkin-spice-latte-candle", "Glass candle with whipped topping and a pink pumpkin")],
@@ -45,9 +41,7 @@ export const products = [
     slug: "sacred-treasure-candle",
     category: "candles",
     name: "Sacred Treasure",
-    tagline: "100% natural soy candle · 6.6 oz",
-    description:
-      "Frankincense & Myrrh. Creamy wax decorated with green leaves and gold-flecked accents. Inspired by the gifts of the wise men (Matt 2:11).",
+    tagline: "10 oz jar",
     price: 15,
     stock: null,
     images: [
