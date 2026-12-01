@@ -102,6 +102,20 @@ export default function Home() {
             <strong className="font-medium text-foreground">10 days</strong> to make and soaps need{" "}
             <strong className="font-medium text-foreground">8 weeks</strong>, including curing time.
           </p>
+          {/* Owner-supplied wording. Remove when the cart and checkout are live. */}
+          <div className="mx-auto mt-8 max-w-2xl rounded-3xl border border-gold/40 bg-sage-light px-6 py-6 leading-relaxed">
+            <p>
+              To place an order contact{" "}
+              <a
+                href="mailto:customer.care.luminabyl@gmail.com"
+                className="break-words underline decoration-gold underline-offset-4 transition hover:text-gold-dark"
+              >
+                customer.care.luminabyl@gmail.com
+              </a>
+              .
+            </p>
+            <p className="mt-2 font-display text-2xl italic">Online orders coming soon!</p>
+          </div>
         </div>
         {categories.map((category) => (
           <div key={category.id} className="mt-16">

@@ -35,7 +35,6 @@ User wants a shopping cart (add to cart → checkout → enter payment info). Th
 
 ## Open questions
 - Proposed 2026-12-01 (replaces Stripe Products suggestion): keep `src/lib/products.js` as the catalog and send name/price to Stripe at checkout. Supabase not needed. Awaiting user OK.
-- All prices are null; some names are placeholders.
 - Are all sales handed over in Maryland? This was assumed by Claude, not stated by the user; the fixed 6% depends on it.
 
 ## Log
@@ -48,3 +47,6 @@ User wants a shopping cart (add to cart → checkout → enter payment info). Th
 - 2026-11-05 — User: sales happen both online pre-order and at the booth; owner contacts buyers to arrange pickup; collect phone number too.
 - 2026-11-05 — User: no variants (sizes go in the description), made to order, MD sales tax now, no accounts (removed Sign in from header). User asked what Supabase is needed for. Explained it's not strictly needed yet and suggested using Stripe Products as the catalog.
 - 2026-12-01 — User returned and asked for a recap. Checked repo: no payment code exists; Stripe test keys are set locally. Corrected: Stripe receipt emails don't carry free-form pickup wording (put it on our confirmation page).
+- 2026-12-01 — User deferred the cart to next time. Added an order-by-email notice under the shop heading in `page.js` (remove at launch). Prices and names are now done. Stock rules changed since: see 2026-12-01-product-photos.md (stock counts; at 0 = made to order, never block). A shared live stock count needs a database, so "no Supabase" only holds if stock stays manual.
+- 2026-12-01 — At the user's request: hid the header "Cart (0)" and replaced "Add to cart" with an "Order" mailto link (subject prefilled with the product name). Restore both when the cart is built.
+- 2026-12-01 — User reviewed and approved; committed and pushed the order notice, Order buttons and hidden cart to main.

@@ -1,7 +1,8 @@
 import ProductGallery from "@/components/ProductGallery";
 import { formatPrice, formatStock } from "@/lib/products";
 
-// Later: link to the product page and a working "Add to cart".
+// "Order" opens an email to the owner. Later: link to the product page and
+// replace it with a working "Add to cart".
 export default function ProductCard({ name, tagline, description, price, stock, images, tone }) {
   const stockLabel = formatStock(stock);
 
@@ -16,13 +17,13 @@ export default function ProductCard({ name, tagline, description, price, stock, 
         </p>
         <p className="mt-4 font-display text-xl italic text-foreground">{formatPrice(price)}</p>
         {stockLabel && <p className="mt-1 text-sm font-medium text-gold-dark">{stockLabel}</p>}
-        <button
-          type="button"
-          disabled
-          className="mt-5 rounded-full bg-accent px-7 py-3 text-sm tracking-wide text-accent-foreground opacity-90 disabled:cursor-not-allowed"
+        <a
+          href={`mailto:customer.care.luminabyl@gmail.com?subject=${encodeURIComponent(`Order: ${name}`)}`}
+          aria-label={`Order ${name} by email`}
+          className="mt-5 inline-block rounded-full bg-accent px-7 py-3 text-sm tracking-wide text-accent-foreground transition hover:bg-accent/90"
         >
-          Add to cart
-        </button>
+          Order
+        </a>
       </div>
     </article>
   );

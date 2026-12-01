@@ -35,13 +35,9 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-5 text-sm">
-          {/* Placeholder cart, wired up when the cart is built. Sign-in is hidden
-              until the owner decides whether the shop will have accounts. */}
-          <span className="rounded-full border border-gold/50 px-4 py-1.5 text-foreground">
-            Cart (0)
-          </span>
-        </div>
+        {/* LATER: the "Cart (0)" pill goes here once the cart is built (old markup:
+            git show 3318d13:src/components/Header.js). Sign-in also stays hidden
+            until the owner decides whether the shop will have accounts. */}
       </div>
     </header>
   );
